@@ -1,0 +1,40 @@
+🔹 Operator Precedence (which runs first)
+
+JavaScript has a defined precedence table. Higher precedence operators are executed before lower ones.
+Some key ones (from highest → lowest):
+
+Member access (obj.prop, obj["key"])
+
+Function call (myFunc())
+
+Increment/Decrement (++a, a--)
+
+Unary (!a, typeof a, +a, -a)
+
+Multiplication/Division/Modulo (*, /, %)
+
+Addition/Subtraction (+, -)
+
+Shift operators (<<, >>, >>>)
+
+Relational (<, >, <=, >=)
+
+Equality (==, !=, ===, !==)
+
+Bitwise AND (&)
+
+Bitwise XOR (^)
+
+Bitwise OR (|)
+
+Logical AND (&&)
+
+Logical OR (||)
+
+Nullish coalescing (??)
+
+Conditional (ternary) (a ? b : c)
+
+Assignment (=, +=, -=, etc.)
+
+Comma (,)

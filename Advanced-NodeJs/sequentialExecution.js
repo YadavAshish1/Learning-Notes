@@ -61,6 +61,7 @@ const doStuffSequentially1 = () =>{
       }, 1000)
 }
 
+//using async await (this is introduced in ES2017)
 const doStuffSequentially2 = async ()=>{
       console.log('starting')
       await delay(1)
